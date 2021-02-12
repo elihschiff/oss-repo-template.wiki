@@ -1,0 +1,3 @@
+I want to do more research into something privacy focused. There are a lot of privacy focused open source projects that exist and that I use on a regular basis. Some examples include firefox and ublock origin. The internet is covered with companies trying to track your every move to make a profit. Firefox is a competitor to chrome and focuses on the user instead of the profits of a mega corporation. Ublock origin takes it one step further. They actively block tracking script by big companies such as google. 
+
+I am interested in focusing on on web related technologies. I have never made a browser extension before so that might be something I would be interested in looking into more.
